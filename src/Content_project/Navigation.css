@@ -1,0 +1,51 @@
+.main-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.second-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap : 21rem;
+}
+
+.list-items {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    list-style-type: none;
+    gap: 4rem;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.list-items li a:link {
+    color: black;
+}
+.list-items li a:visited {
+    color: black;
+}
+
+
+.list-items li a:hover {
+    color: rgb(237, 119, 139);
+}
+.list-items li a {
+    text-decoration: none;
+}
+
+.button-navigation {
+    padding: 0.3rem 0.5rem;
+    font-size: 1.2rem;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+
+}
+.button-navigation:hover {
+    background-color: rgb(202, 39, 39);
+}

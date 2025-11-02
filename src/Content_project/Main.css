@@ -1,0 +1,60 @@
+/* common side */
+.box-main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-inline: 7rem;
+    margin-top: 3rem;
+    
+}
+
+/* Left side editing. */
+ .box-second {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.content-main {
+    font-size: 8.2rem;
+    font-weight: 700;
+    line-height: 7rem;
+} 
+
+.content-main-small {
+    font-size: 1rem;
+    margin-right: 10rem;
+    letter-spacing: 0.04rem;
+    word-spacing: 0.4rem;
+    line-height: 1.2rem;
+    color: rgb(37, 33, 33);
+}
+
+.button-two {
+    background-color: white;
+    font-size: 1.5rem;
+    padding: 0.2rem 0.6rem;
+    border: 2px solid black;
+    border-radius: 0.6rem;
+}
+
+
+.button-two:hover {
+    background-color: red;
+    color: white;
+    border: 2px solid red;
+}
+
+.button-main {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.last-paragraph {
+    margin-bottom: 0.6rem;
+}
+
+.span-margin {
+    margin-right: 0.6rem;
+}
